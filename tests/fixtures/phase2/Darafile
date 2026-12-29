@@ -1,0 +1,16 @@
+{
+  "scope": "alibabacloud",
+  "name": "phase2",
+  "version": "1.2.3",
+  "main": "./main.dara",
+  "libraries": {
+    "OpenApi": "alibabacloud:OpenApi:*"
+  },
+  "releases": {
+    "python": "tea_python_tests:1.2.3"
+  },
+  "python": {
+    "package": "tea_python_tests",
+    "clientName": "client"
+  }
+}

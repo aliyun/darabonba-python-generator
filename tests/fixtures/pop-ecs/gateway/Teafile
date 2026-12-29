@@ -1,0 +1,13 @@
+{
+  "scope": "alibabacloud",
+  "name": "GatewayPOPV2",
+  "version": "0.1.1",
+  "main": "./main.tea",
+  "releases": {
+    "python": "alibabacloud_gateway_pop:0.0.8"
+  },
+  "python": {
+    "package": "alibabacloud_gateway_pop",
+    "clientName": "client"
+  }
+}
