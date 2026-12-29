@@ -1,5 +1,9 @@
 # ChangeLog
 
+# 2.0.16
+- Include the installed SDK version and endpoint source in the User-Agent of generated OpenAPI clients.
+- Use non-blocking `await DaraCore.sleep_async(...)` for asynchronous retry backoff so the event loop remains responsive and cancellation is honored.
+
 # 2.0.15
 - Fixed `$Error.message` codegen to avoid accessing non-existent `Exception.message` in Python 3.
 

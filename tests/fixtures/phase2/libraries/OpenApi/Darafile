@@ -1,0 +1,13 @@
+{
+  "scope": "alibabacloud",
+  "name": "OpenApi",
+  "version": "0.4.9",
+  "main": "./openapi.dara",
+  "releases": {
+    "python": "alibabacloud_tea_openapi:0.4.9"
+  },
+  "python": {
+    "package": "alibabacloud_tea_openapi",
+    "clientName": "client"
+  }
+}

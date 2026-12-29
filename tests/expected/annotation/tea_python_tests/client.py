@@ -65,7 +65,7 @@ class Client:
             if _retries_attempted > 0:
                 _backoff_time = DaraCore.get_backoff_time(_runtime.get('retryOptions'), _context)
                 if _backoff_time > 0:
-                    DaraCore.sleep(_backoff_time)
+                    await DaraCore.sleep_async(_backoff_time)
             _retries_attempted = _retries_attempted + 1
             try:
                 _request = DaraRequest()
